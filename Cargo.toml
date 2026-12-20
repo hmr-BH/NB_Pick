@@ -4,7 +4,7 @@ version = "0.2.0"
 edition = "2024"
 rust-version = "1.92"
 description = "Offline classroom person picker"
-license = "MIT"
+license-file = "LICENSE"
 build = "build.rs"
 
 [dependencies]

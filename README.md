@@ -46,4 +46,6 @@ powershell -ExecutionPolicy Bypass -File scripts/package.ps1
 
 ## 许可证
 
+本项目采用 [MITNC-1.0](./LICENSE)（MIT + NO CLAUDE）许可证。
+
 YOLOX-s ONNX 模型来自 [Megvii-BaseDetection/YOLOX](https://github.com/Megvii-BaseDetection/YOLOX/releases/tag/0.1.1rc0)，使用 COCO 的 `person` 类别；许可证见 `assets/models/LICENSE-YOLOX`。人体关键点复核使用 [RTMPose-t WholeBody133](https://huggingface.co/RabbitDaisuke/RTMPose-Wholebody-onnx)，许可证见 `assets/models/LICENSE-RTMPose`。音效由程序实时合成，无外部音频素材。
